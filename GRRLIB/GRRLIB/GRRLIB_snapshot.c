@@ -34,7 +34,7 @@ void  GRRLIB_Screen2Texture (u16 posx, u16 posy, GRRLIB_texImg *tex, bool clear)
         return;
     }
     GX_SetTexCopySrc(posx, posy, tex->w, tex->h);
-    GX_SetTexCopyDst(tex->w, tex->h, tex->format, GX_FALSE);
+    GX_SetTexCopyDst(tex->w, tex->h, tex->format, GX_COPY_PROGRESSIVE);
     GX_CopyTex(tex->data, GX_FALSE);
     GX_PixModeSync();
     GRRLIB_FlushTex(tex);
