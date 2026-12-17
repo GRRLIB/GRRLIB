@@ -158,6 +158,7 @@ void GRRLIB_2dMode(void);
 void GRRLIB_ObjectViewBegin(void);
 void GRRLIB_ObjectViewScale(f32 scalx, f32 scaly, f32 scalz);
 void GRRLIB_ObjectViewRotate(f32 angx, f32 angy, f32 angz);
+void GRRLIB_ObjectViewRotateQuat(f32 qx, f32 qy, f32 qz, f32 qw);
 void GRRLIB_ObjectViewTrans(f32 posx, f32 posy, f32 posz);
 void GRRLIB_ObjectViewEnd(void);
 void GRRLIB_ObjectView(f32 posx, f32 posy, f32 posz, f32 angx, f32 angy, f32 angz, f32 scalx, f32 scaly, f32 scalz);
