@@ -203,6 +203,31 @@ void GRRLIB_ObjectViewRotate(f32 angx, f32 angy, f32 angz) {
     guMtxConcat(m, _ObjTransformationMtx, _ObjTransformationMtx);
 }
 
+
+
+/**
+ * Use quaternion to rotate the object matrix to draw object.
+ * @param qx x component of quaternion object rotation.
+ * @param qy y component of quaternion object rotation.
+ * @param qz z component of quaternion object rotation.
+ * @param qw w component of quaternion object rotation.
+ */
+void GRRLIB_ObjectViewRotateQuat(f32 qx, f32 qy, f32 qz, f32 qw) {
+    Mtx m;
+    guQuaternion q;
+
+    guMtxIdentity(m);
+
+    q.x = qx;
+    q.y = qy;
+    q.z = qz;
+    q.w = qw;
+
+    c_guMtxQuat(m,&q);
+
+    guMtxConcat(m, _ObjTransformationMtx, _ObjTransformationMtx);
+}
+
 /**
  * Translate the object matrix to draw object.
  * @param posx x position of the object.
