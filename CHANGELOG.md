@@ -4,6 +4,7 @@ All notable changes to this project will be documented in this file.
 
 ## [Unreleased][]
 
+- Add `GRRLIB_ObjectViewRotateQuat()` for object-view matrix rotation by quaternion.
 - Add `GRRLIB_PrintfSystemFont()` to print text using the ROM font on non-Japanese systems.
 - Allow rendering of paletted PNG images.
 - Use `SYS_MainLoop()` in all examples.
