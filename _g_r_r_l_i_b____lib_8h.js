@@ -51,6 +51,7 @@ var _g_r_r_l_i_b____lib_8h =
     [ "GRRLIB_ObjectViewEnd", "group___all_func.html#gac174d61b9a21730a97a8aa6ba59c8e2e", null ],
     [ "GRRLIB_ObjectViewInv", "group___all_func.html#ga03814286ada96c4a38fa36b9477bbd7c", null ],
     [ "GRRLIB_ObjectViewRotate", "group___all_func.html#ga50ff0217cfeb128711fb1f3db3df4c8d", null ],
+    [ "GRRLIB_ObjectViewRotateQuat", "group___all_func.html#ga167040a9669e795bb6f94ea2dbcbd1af", null ],
     [ "GRRLIB_ObjectViewScale", "group___all_func.html#ga8e03d189c20637432df8dbf7d8c6948a", null ],
     [ "GRRLIB_ObjectViewTrans", "group___all_func.html#ga6991c87a4e1eff876be3733caa9b5947", null ],
     [ "GRRLIB_PrintBMF", "group___all_func.html#gabc7a3deff6baf1923bbde413c036ef96", null ],

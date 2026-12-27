@@ -131,6 +131,7 @@ var group___all_func =
     [ "GRRLIB_ObjectViewEnd", "group___all_func.html#gac174d61b9a21730a97a8aa6ba59c8e2e", null ],
     [ "GRRLIB_ObjectViewInv", "group___all_func.html#ga03814286ada96c4a38fa36b9477bbd7c", null ],
     [ "GRRLIB_ObjectViewRotate", "group___all_func.html#ga50ff0217cfeb128711fb1f3db3df4c8d", null ],
+    [ "GRRLIB_ObjectViewRotateQuat", "group___all_func.html#ga167040a9669e795bb6f94ea2dbcbd1af", null ],
     [ "GRRLIB_ObjectViewScale", "group___all_func.html#ga8e03d189c20637432df8dbf7d8c6948a", null ],
     [ "GRRLIB_ObjectViewTrans", "group___all_func.html#ga6991c87a4e1eff876be3733caa9b5947", null ],
     [ "GRRLIB_Plot", "group___all_func.html#ga3d9c6c2d1661d8cbe149b27ad5f6e288", null ],
